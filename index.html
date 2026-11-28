@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vine &amp; Oak — Liquor Store</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <a class="logo" href="#home">VINE &amp; OAK</a>
+
+    <button
+      class="menu-button"
+      type="button"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav aria-label="Main navigation">
+      <a href="#collection">Collection</a>
+      <a href="#about">Our Story</a>
+      <a href="#newsletter">Newsletter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">Exceptional Spirits &amp; Fine Wine</p>
+      <h1>Discover Your Perfect Pour</h1>
+      <p>
+        Carefully selected wines, whiskeys, cocktails, and craft spirits
+        for every celebration.
+      </p>
+      <a class="button" href="#collection">Explore the Collection</a>
+    </section>
+
+    <section class="section products" id="collection">
+      <p class="eyebrow">Curated Selections</p>
+      <h2>Featured Bottles</h2>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?auto=format&fit=crop&w=900&q=80"
+            alt="Red wine bottles"
+          >
+          <div>
+            <h3>Fine Wines</h3>
+            <p>Rich reds, elegant whites, and sparkling favourites.</p>
+            <strong>From ₹1,500</strong>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1569529465841-dfecdab7503b?auto=format&fit=crop&w=900&q=80"
+            alt="Whiskey bottle and glass"
+          >
+          <div>
+            <h3>Whiskey &amp; Bourbon</h3>
+            <p>Classic and small-batch spirits with character.</p>
+            <strong>From ₹2,900</strong>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=900&q=80"
+            alt="Craft cocktails"
+          >
+          <div>
+            <h3>Cocktails &amp; Gifts</h3>
+            <p>Ready-to-serve drinks and beautifully packaged gifts.</p>
+            <strong>From ₹2,100</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <img
+        src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=1200&q=80"
+        alt="Wine glasses in a cellar"
+      >
+
+      <div>
+        <p class="eyebrow">Our Story</p>
+        <h2>Selected with Care</h2>
+        <p>
+          Vine &amp; Oak brings together exceptional drinks from respected
+          vineyards and independent distilleries. Our collection is chosen
+          for quality, craftsmanship, and memorable occasions.
+        </p>
+
+        <button class="button" type="button" id="offer-button">
+          Reveal Today's Offer
+        </button>
+        <p class="message" id="offer" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section newsletter" id="newsletter">
+      <h2>Join Our Cellar Club</h2>
+      <p>Receive news of new arrivals and special offers.</p>
+
+      <form id="newsletter-form">
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+          aria-label="Email address"
+          required
+        >
+        <button class="button" type="submit">Subscribe</button>
+      </form>
+
+      <p class="message" id="newsletter-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Vine &amp; Oak · Drink Responsibly · 21+</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,278 @@
+:root {
+  --navy: #18212c;
+  --cream: #f7f1e5;
+  --gold: #c29a5b;
+  --burgundy: #67283b;
+  --muted: #6e6a63;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--navy);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 7%;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.logo {
+  color: var(--gold);
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu-button {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--white);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 70vh;
+  display: grid;
+  align-content: center;
+  padding: 5rem 10%;
+  color: var(--white);
+  background:
+    linear-gradient(rgb(24 33 44 / 70%), rgb(24 33 44 / 70%)),
+    url("https://images.unsplash.com/photo-1474722883778-792e7990302f?auto=format&fit=crop&w=1600&q=80");
+  background-position: center;
+  background-size: cover;
+}
+
+.hero h1 {
+  max-width: 650px;
+  margin: 0.3rem 0 1rem;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1;
+}
+
+.hero p {
+  max-width: 600px;
+  margin-bottom: 1.5rem;
+  font-family: Arial, sans-serif;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-block;
+  width: fit-content;
+  padding: 0.8rem 1.4rem;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: var(--navy);
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+main section {
+  scroll-margin-top: 5rem;
+}
+
+.section {
+  padding: 4.5rem 10%;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 2.3rem;
+}
+
+.section > p {
+  max-width: 700px;
+  color: var(--muted);
+}
+
+.products {
+  background: var(--white);
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  margin-top: 2.5rem;
+}
+
+.product-card {
+  border: 1px solid #e4dac7;
+  background: var(--cream);
+  overflow: hidden;
+}
+
+.product-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.product-card div {
+  padding: 1.2rem;
+}
+
+.product-card h3 {
+  margin: 0;
+  color: var(--burgundy);
+}
+
+.product-card p {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+.about img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.newsletter {
+  background: var(--burgundy);
+  color: var(--white);
+  text-align: center;
+}
+
+.newsletter p {
+  color: #f1dfdf;
+  font-family: Arial, sans-serif;
+}
+
+.newsletter input {
+  width: min(420px, 70%);
+  padding: 0.8rem;
+  border: 0;
+  font: inherit;
+}
+
+.newsletter button {
+  margin-left: 0.3rem;
+}
+
+.message {
+  min-height: 1.5rem;
+  font-weight: bold;
+}
+
+footer {
+  padding: 1.5rem;
+  background: var(--navy);
+  color: #b9c0c8;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+@media (max-width: 750px) {
+  header {
+    padding-inline: 6%;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.5rem 6% 1rem;
+    background: var(--navy);
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  nav a {
+    padding: 0.7rem 0;
+  }
+
+  .hero,
+  .section {
+    padding-inline: 7%;
+  }
+
+  .product-grid,
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .about img {
+    height: 300px;
+  }
+
+  .newsletter input {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+  .newsletter button {
+    width: 100%;
+    margin-left: 0;
+  }
+}
